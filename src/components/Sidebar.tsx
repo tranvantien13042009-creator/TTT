@@ -32,7 +32,6 @@ import {
   PanelLeftOpen,
   Video
 } from 'lucide-react';
-import studyflowLogoMark from '/assets/aistudio/logo_studyflow_clean.png';
 import { ViewTab, StudentProfile } from '../types';
 import { STUDY_TIPS, COPYRIGHT_INFO } from '../data/initialData';
 import { Avatar } from './Avatar';
