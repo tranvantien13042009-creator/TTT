@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Sun, Moon, GraduationCap, ShieldCheck, Volume2, VolumeX } from 'lucide-react';
-import studyflowLogoMark from '../assets/images/studyflow_logo_mark.png';
+import studyflowLogoMark from '../../Glossy Study Flow Owl Logo.png';
 import { TeacherProfile } from '../types';
 import { Avatar } from './Avatar';
 import { loadUiPreferences, updateUiPreferences } from '../utils/uiPreferences';
